@@ -1,0 +1,5 @@
+# Unreleased
+
+# 1.2.0
+
+* Initial release of the Terraform module wrapping the Discourse on AWS by FOSSonCloud pattern (Discourse Pattern 1.2.0 / Discourse v2026.3.0).

@@ -1,5 +1,9 @@
 # Unreleased
 
+# 1.5.0
+
+* Update to Discourse on AWS by FOSSonCloud pattern 1.5.0.
+
 # 1.4.2
 
 * Update to Discourse on AWS by FOSSonCloud pattern 1.4.2.

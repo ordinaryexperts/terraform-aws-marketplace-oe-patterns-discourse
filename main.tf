@@ -11,7 +11,7 @@ terraform {
 resource "aws_cloudformation_stack" "oe_patterns_discourse" {
   name = var.stack_name
 
-  template_url = "https://awsmp-cft-360312772214-1782838185296.s3.us-east-1.amazonaws.com/fdbc918e-ff4a-49bc-ab60-7db24a6c38df/template.yaml"
+  template_url = "https://awsmp-cft-360312772214-1782838185296.s3.us-east-1.amazonaws.com/e9aafe27-887f-4aa1-8048-38ae7a597819/template.yaml"
 
   capabilities = ["CAPABILITY_NAMED_IAM"]
 
